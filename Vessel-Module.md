@@ -1,4 +1,4 @@
-# Retrieves and writes vessels objects to the API.
+# Retrieves and writes vessel objects to the API.
 
 ## Query Params
 **include**
