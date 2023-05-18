@@ -11,7 +11,7 @@
 * **communicationEquipments.type** _- includes vessel communication equipments e.g. "VHF"_
 * **inspectors** _- includes vessel inspectors "Ivar S. Inspektør"_
 * **maintenances** _- includes vessel planned maintenances_ 
-* **maintenances.approvedBy** _- includes vessel maintenances approvers .e.g. "Tony Johansen"
+* **maintenances.approvedBy** _- includes vessel maintenances approvers .e.g. "Tony Johansen"_
 
 **filter**
 * name
