@@ -2,16 +2,16 @@
 
 ## Query Params
 **include**
-* state _includes vessel state e.g. "Ledig på base" _
-* state.stateCategory _incudes vessel state category e.g. "Operativ"_
-* class _Vessel class e.g. "Skomvær-klassen"_
-* capabilities _includes capabilities e.g. "Dykker"_
-* station _includes vessel station e.g. "Skjærhalden"
-* type _includes vessel type e.g. "Ambulanse"_
-* communicationEquipments.type _includes vessel communication equipments e.g. "VHF"_
-* inspectors _includes vessel inspectors "Ivar S. Inspektør"_
-* maintenances _includes vessel planned maintenances_ 
-* maintenances.approvedBy _includes vessel maintenances approvers .e.g. "Tony Johansen"
+* **state** _includes vessel state e.g. "Ledig på base"_
+* **state.stateCategory** _incudes vessel state category e.g. "Operativ"_
+* **class** _Vessel class e.g. "Skomvær-klassen"_
+* **capabilities** _includes capabilities e.g. "Dykker"_
+* **station** _includes vessel station e.g. "Skjærhalden"
+* **type** _includes vessel type e.g. "Ambulanse"_
+* **communicationEquipments.type** _includes vessel communication equipments e.g. "VHF"_
+* **inspectors** _includes vessel inspectors "Ivar S. Inspektør"_
+* **maintenances** _includes vessel planned maintenances_ 
+* **maintenances.approvedBy** _includes vessel maintenances approvers .e.g. "Tony Johansen"
 
 **filter**
 * name
