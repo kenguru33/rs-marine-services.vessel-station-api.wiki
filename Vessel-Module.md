@@ -20,6 +20,6 @@
 * state
 * class
 
-### How to use include to add responses with relations
+### How to use include to get responses with relations
 Include vessel _state_ in the response:
 `https://rs-vessel-station-api.rs.no/vessel?include=state`
